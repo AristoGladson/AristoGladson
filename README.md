@@ -1,45 +1,71 @@
-# ARISTO GLADSON
+<!-- ARISTO GLADSON | GITHUB PROFILE -->
 
-### UNITY GAME DEVELOPER
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:180B35,100:00E5FF&height=220&section=header&text=ARISTO%20GLADSON&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=UNITY%206%20%7C%20GAMEPLAY%20PROGRAMMING%20%7C%20C%23&descAlignY=58&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,40:180B35,100:00E5FF\&height=220\&section=header\&text=ARISTO%20GLADSON\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=UNITY%206%20%7C%20GAMEPLAY%20PROGRAMMING%20%7C%20C%23\&descAlignY=58\&descSize=15\&animation=fadeIn)" width="100%"/>
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=ARISTO%20GLADSON&fontSize=55&color=0:090014,50:31205C,100:00D9FF&stroke=00D9FF&fontColor=FFFFFF&animation=fadeIn&desc=UNITY%20GAME%20DEVELOPER&descSize=18&descAlignY=70" width="100%"/>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=600&lines=Unity+6+Game+Developer;C%23+%7C+C%2B%2B+Programmer;Gameplay+Mechanics+%26+Systems;3D+Game+Development](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2500\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=600\&lines=Unity+6+Game+Developer;C%23+%7C+C%2B%2B+Programmer;Gameplay+Mechanics+%26+Systems;3D+Game+Development)" />
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=550&lines=Unity+6+Game+Developer;C%23+%7C+C%2B%2B;Gameplay+Programming;3D+Game+Development" />
+
+</div>
 
 ---
 
-### ◈ PROFILE
+<div align="center">
 
-Game Development student focused on Unity 6, C# programming, gameplay development and 3D game technologies. Continuously improving technical skills through learning, experimentation and development.
+### `// DEVELOPER PROFILE`
 
-### ◈ TECHNICAL SKILLS
+</div>
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=unity,cs,cpp,blender,ps,visualstudio&theme=dark](https://skillicons.dev/icons?i=unity,cs,cpp,blender,ps,visualstudio\&theme=dark)" /> \</p>
+Game Development student passionate about **Unity 3D, gameplay programming and interactive technologies.** Focused on improving programming skills and developing technical expertise in game development.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/UNITY_6-Intermediate-8B5CF6?style=for-the-badge&logo=unity&logoColor=white](https://img.shields.io/badge/UNITY_6-Intermediate-8B5CF6?style=for-the-badge\&logo=unity\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C%23-Intermediate-9B6DFF?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-Intermediate-9B6DFF?style=for-the-badge\&logo=csharp\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C%2B%2B-Intermediate-00C8FF?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-Intermediate-00C8FF?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/MAYA-Basic_Modeling-00B8A9?style=for-the-badge&logo=autodesk&logoColor=white](https://img.shields.io/badge/MAYA-Basic_Modeling-00B8A9?style=for-the-badge\&logo=autodesk\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PHOTOSHOP-Intermediate-1473E6?style=for-the-badge&logo=adobephotoshop&logoColor=white](https://img.shields.io/badge/PHOTOSHOP-Intermediate-1473E6?style=for-the-badge\&logo=adobephotoshop\&logoColor=white)"/> \</p>
+<br/>
 
-### ◈ GITHUB ANALYTICS
+<div align="center">
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=9B6DFF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00E5FF\&icon_color=9B6DFF\&text_color=C9D1D9)" width="49%"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00E5FF\&text_color=C9D1D9)" width="41%"/> \</p>
+### `// TECHNOLOGIES & TOOLS`
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=00E5FF&fire=9B6DFF&currStreakLabel=00E5FF](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME\&theme=transparent\&hide_border=true\&ring=00E5FF\&fire=9B6DFF\&currStreakLabel=00E5FF)" width="65%"/> \</p>
+<img src="https://skillicons.dev/icons?i=unity,cs,cpp,visualstudio,blender,ps&theme=dark" />
 
-### ◈ CONTRIBUTION ACTIVITY
+<br/><br/>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=090014&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&bg_color=090014\&color=00E5FF\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" width="100%"/>
-\</p>
+<img src="https://img.shields.io/badge/Unity_6-Intermediate-7B61FF?style=flat-square&logo=unity&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-Intermediate-9B6DFF?style=flat-square&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%2B%2B-Intermediate-00BFFF?style=flat-square&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Maya-Basic_Modeling-00B8A9?style=flat-square&logo=autodesk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Photoshop-Intermediate-1473E6?style=flat-square&logo=adobephotoshop&logoColor=white"/>
+
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:090014&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00E5FF,100:090014\&height=120\&section=footer)"/>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<b>GAME DEVELOPMENT • UNITY • PROGRAMMING\</b>
-\</p>
+### `// GITHUB STATISTICS`
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=090014&title_color=00D9FF&icon_color=9B6DFF&text_color=FFFFFF&rank_icon=github"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=090014&title_color=00D9FF&text_color=FFFFFF"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=090014&ring=00D9FF&fire=9B6DFF&currStreakLabel=00D9FF&sideLabels=FFFFFF&dates=888888" width="70%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### `// CONTRIBUTION ACTIVITY`
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=090014&color=00D9FF&line=9B6DFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00D9FF,100:090014&section=footer" width="100%"/>
+
+**UNITY • C# • C++ • GAME DEVELOPMENT**
+
+</div>
