@@ -1,88 +1,45 @@
-# 👾 ARISTO GLADSON
+# ARISTO GLADSON
 
-### 🎮 Game Developer | Unity 6 | C# | C++
+### UNITY GAME DEVELOPER
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+Interactive+Worlds;Unity+6+Game+Developer;Gameplay+%26+Mechanics+Development;Turning+Ideas+Into+Playable+Experiences" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:180B35,100:00E5FF&height=220&section=header&text=ARISTO%20GLADSON&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=UNITY%206%20%7C%20GAMEPLAY%20PROGRAMMING%20%7C%20C%23&descAlignY=58&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,40:180B35,100:00E5FF\&height=220\&section=header\&text=ARISTO%20GLADSON\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=UNITY%206%20%7C%20GAMEPLAY%20PROGRAMMING%20%7C%20C%23\&descAlignY=58\&descSize=15\&animation=fadeIn)" width="100%"/>
+\</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:101B35,100:00D9FF&height=2&section=header" width="100%"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=600&lines=Unity+6+Game+Developer;C%23+%7C+C%2B%2B+Programmer;Gameplay+Mechanics+%26+Systems;3D+Game+Development](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2500\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=600\&lines=Unity+6+Game+Developer;C%23+%7C+C%2B%2B+Programmer;Gameplay+Mechanics+%26+Systems;3D+Game+Development)" />
+\</p>
 
-## 🧑‍💻 About Me
+---
 
-I'm a passionate **Game Development student** focused on creating interactive 3D experiences and gameplay systems.
+### ◈ PROFILE
 
-- 🎮 Developing games using **Unity 6**
-- 💻 Programming with **C# and C++**
-- 🕹️ Interested in gameplay programming and game mechanics
-- 🧊 Basic 3D modeling using Autodesk Maya
-- 🎨 Photoshop for visual design and editing
-- 🚀 Constantly learning, experimenting and building new prototypes.
+Game Development student focused on Unity 6, C# programming, gameplay development and 3D game technologies. Continuously improving technical skills through learning, experimentation and development.
 
-> My goal is to create memorable gameplay experiences through creativity, programming and technical problem-solving.
+### ◈ TECHNICAL SKILLS
 
-## ⚡ Tech Stack & Skills
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=unity,cs,cpp,blender,ps,visualstudio&theme=dark](https://skillicons.dev/icons?i=unity,cs,cpp,blender,ps,visualstudio\&theme=dark)" /> \</p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,visualstudio,blender,ps&theme=dark" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/UNITY_6-Intermediate-8B5CF6?style=for-the-badge&logo=unity&logoColor=white](https://img.shields.io/badge/UNITY_6-Intermediate-8B5CF6?style=for-the-badge\&logo=unity\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C%23-Intermediate-9B6DFF?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-Intermediate-9B6DFF?style=for-the-badge\&logo=csharp\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C%2B%2B-Intermediate-00C8FF?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-Intermediate-00C8FF?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/MAYA-Basic_Modeling-00B8A9?style=for-the-badge&logo=autodesk&logoColor=white](https://img.shields.io/badge/MAYA-Basic_Modeling-00B8A9?style=for-the-badge\&logo=autodesk\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PHOTOSHOP-Intermediate-1473E6?style=for-the-badge&logo=adobephotoshop&logoColor=white](https://img.shields.io/badge/PHOTOSHOP-Intermediate-1473E6?style=for-the-badge\&logo=adobephotoshop\&logoColor=white)"/> \</p>
 
-| Skill | Level |
-|---|---|
-| Unity 6 | Intermediate |
-| C# | Intermediate |
-| C++ | Intermediate |
-| Autodesk Maya | Basic Modeling |
-| Adobe Photoshop | Intermediate |
+### ◈ GITHUB ANALYTICS
 
-## 🎮 Featured Projects
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=9B6DFF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00E5FF\&icon_color=9B6DFF\&text_color=C9D1D9)" width="49%"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00E5FF\&text_color=C9D1D9)" width="41%"/> \</p>
 
-### 🚀 Rise Together
-A multiplayer 3D platforming experience featuring:
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=00E5FF&fire=9B6DFF&currStreakLabel=00E5FF](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME\&theme=transparent\&hide_border=true\&ring=00E5FF\&fire=9B6DFF\&currStreakLabel=00E5FF)" width="65%"/> \</p>
 
-- Multiplayer gameplay
-- Checkpoint and respawn system
-- Moving platforms and obstacles
-- Interactive map mechanics
-- Lift and environmental interactions
+### ◈ CONTRIBUTION ACTIVITY
 
-### 🧪 More Projects Coming Soon
-Currently developing new gameplay prototypes and experimenting with different mechanics.
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=090014&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&bg_color=090014\&color=00E5FF\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" width="100%"/>
+\</p>
 
-## 📊 GitHub Statistics
+---
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F7FF&icon_color=00F7FF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F7FF" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:090014&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00E5FF,100:090014\&height=120\&section=footer)"/>
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=050816&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" width="65%" />
-</p>
-
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</p>
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00A9FF"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,100:00D9FF&height=100&section=footer"/>
-</p>
-
-<p align="center">
-  <i>"Dream. Build. Play. Repeat."</i>
-</p>
+\<p align="center">
+&#x20; \<b>GAME DEVELOPMENT • UNITY • PROGRAMMING\</b>
+\</p>
