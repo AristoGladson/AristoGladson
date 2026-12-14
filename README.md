@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=ARISTO%20GLADSON&fontSize=55&color=0:090014,50:31205C,100:00D9FF&stroke=00D9FF&fontColor=FFFFFF&animation=fadeIn&desc=UNITY%20GAME%20DEVELOPER&descSize=18&descAlignY=70" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=550&lines=Unity+6+Game+Developer;C%23+%7C+C%2B%2B;Gameplay+Programming;3D+Game+Development" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=550&lines=Unity+6+Game+Developer;C%23+%7C+C%2B%2B;Gameplay+Programming;3D+Game+Development;Contact%3A+aristogladson526%40gmail.com" />
 
 </div>
 
@@ -56,9 +56,15 @@ Game Development student passionate about **Unity 3D, gameplay programming and i
 
 <div align="center">
 
-### `// CONTRIBUTION ACTIVITY`
+### `// GET IN TOUCH`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=090014&color=00D9FF&line=9B6DFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<a href="mailto:aristogladson526@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-aristogladson526%40gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=1000&color=9B6DFF&center=true&vCenter=true&width=450&lines=Thanks+for+visiting+my+profile!;Let's+connect+and+create." />
 
 </div>
 
